@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Odyssey</title>
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="./styles.css">
+    <!-- favicon -->
+     <link rel="icon" type="image/png" href=".//images/logo.png">
+    <!-- tailwind -->
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- google fonts -->
+    <!-- fontawesome -->
+</head>
+<body>
+    <!-- navbar -->
+            
+
+
+
+<nav class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b border-default text-white">
+  <div class="absolute top-0 left-0 w-full bg-transparent z-50 max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="./images/logo.png" class="h-12" alt="Flowbite Logo">
+        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap">Cosmic Odyssey</span>
+        
+    </a>
+    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <button type="button" class="text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none">Get started</button>
+        <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-sticky" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+        </button>
+    </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="#" class="block py-2 px-3 text-white bg-brand rounded-sm md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+        </li>
+        <li>
+          <a href="#about" class="block py-2 px-3 text-white bg-brand rounded-sm md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">About</a>
+        </li>
+        <li>
+          <a href="#planets" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Planets</a>
+        </li>
+        <li>
+          <a href="#moon" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Moon</a>
+        </li>
+     
+        <li>
+          <a href="#galaxy" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Galaxy</a>
+        </li>
+        <li>
+          <a href="#contact" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- home -->
+ <!-- <section>
+  <div class="bg-[url('https://cdn.theatlantic.com/thumbor/TJADQof7L9fL3b7dva5NdxF_cDA=/900x593/media/img/photo/2015/07/viewing-earth-from-above/e09_ISS044-E-12073/original.jpg')]"></div>
+ </section> -->
+
+<!-- <section>
+  <div class="h-screen w-full bg-[url('https://images.unsplash.com/photo-1634176866089-b633f4aec882?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center">
+  <div class="py-50 mx-25">
+    <h1 class=" text-5xl md:text-5xl font-bold text-white ">
+      Explore the Universe
+      <br>
+      One Scroll at a Time.
+    </h1>
+    <p class="pr-150 text-justify mt-4 text-white">Embark on an unforgettable journey through the cosmos, where every scroll reveals a new celestial wonder. From our home planet Earth to the farthest reaches of the galaxy, explore the beauty, mystery, and endless possibilities of the universe.</p>
+
+    <button class=" my-3 mt-8 px-6 py-3 bg-blue-500 text-white rounded-full hover:bg-cyan-600">
+      Start Journey
+    </button>
+    </div>
+
+</div>
+
+</section> -->
+
+<!-- <section>
+  <div class="h-screen w-full bg-[url('https://wallpapercave.com/wp/wp9757216.jpg')] bg-cover bg-center">
+  <div class="py-50 mx-25">
+    <h1 class=" text-5xl md:text-5xl font-bold text-white ">
+      Explore the Universe
+      <br>
+      One Scroll at a Time.
+    </h1>
+    <p class="pr-150 text-justify mt-4 text-white">Embark on an unforgettable journey through the cosmos, where every scroll reveals a new celestial wonder. From our home planet Earth to the farthest reaches of the galaxy, explore the beauty, mystery, and endless possibilities of the universe.</p>
+
+    <button class="  mt-8 px-6 py-3 bg-blue-800 text-white rounded-full hover:bg-blue-600">
+      Start Journey
+    </button>
+    </div>
+
+</div>
+
+</section> -->
+<!-- Hero Section -->
+<!-- <section>
+    <div class="text-white h-screen w-full bg-[url('https://images.unsplash.com/photo-1472712739516-7ad2b786e1f7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHNwYWNlJTIwc2t5fGVufDB8fDB8fHww')] bg-cover bg-fixed bg-no-repeat">
+         
+      <div class="mx-25 text-white py-50">
+      <h1 class="text-5xl font-bold">Explore the Universe <br>One Scroll at a Time.</h1>
+      <p class="text-justify max-w-2xl">Embark on an unforgettable journey through the cosmos, where every scroll reveals a new celestial wonder. From our home planet Earth to the farthest reaches of the galaxy, explore the beauty, mystery, and endless possibilities of the universe.</p>
+     <br> <button type="button" class="text-white bg-blue-800 box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Start Journey</button>
+
+      </div>
+      <div>
+        <img src="./images/astroo.avif" alt="">
+      <img src=".//images/cloud 1.avif" alt="">
+      <img src=".//images/cloud 1.avif" alt="">
+      <img src=".//images/cloud 1.avif" alt="">
+      <img src=".//images/cloud 1.avif" alt="">
+
+      
+      
+      </div>
+    </div>
+</section> -->
+<!-- <section class="relative h-screen w-full overflow-hidden bg-cover bg-center bg-fixed"
+  style="background-image:url('https://images.unsplash.com/photo-1472712739516-7ad2b786e1f7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHNwYWNlJTIwc2t5fGVufDB8fDB8fHww');">
+
+  <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-6">
+    <div class="max-w-2xl text-white">
+      <h1 class="text-5xl font-bold">Explore the Universe <br> One Scroll at a Time.</h1>
+      <p class="mt-6 text-justify">
+        Embark on an unforgettable journey through the cosmos...
+      </p>
+      <button class="mt-6 rounded bg-blue-800 px-4 py-2.5 text-sm font-medium text-white">
+        Start Journey
+      </button>
+    </div>
+  </div>
+
+
+ 
+
+</section> -->
+
+<!-- parallax with home -->
+ <!-- parallax -->
+ <section
+  class="relative h-screen overflow-hidden bg-cover bg-center"
+  style="background-image:url('https://images.unsplash.com/photo-1472712739516-7ad2b786e1f7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHNwYWNlJTIwc2t5fGVufDB8fDB8fHww');">
+
+  <div class="parallax">
+
+    <!-- clouds -->
+<img src="./images/cloud 1.avif" class="cloud cloud1" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud2" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud3" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud4" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud5" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud6" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud7" alt="">
+<img src="./images/cloud 1.avif" class="cloud cloud8" alt="">
+    <!-- Astronaut -->
+    <img src="./images/astroo.avif" class="astro" alt="">
+
+    <!-- Content -->
+    <div class="content">
+      <h1 class="title">
+        Explore the Universe <br>
+        One Scroll at a Time.
+      </h1>
+
+      <p class="text-justify">
+        Embark on an unforgettable journey through the cosmos, where every scroll reveals a new celestial wonder. From our home planet Earth to the farthest reaches of the galaxy, explore the beauty, mystery, and endless possibilities of the universe.
+      </p>
+
+      <button class="bg-blue-900 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition duration-300 hover:scale-105">
+        Start Journey
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- about -->
+<section id="about"
+    class="relative py-24 overflow-hidden bg-[url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center bg-fixed">
+<!-- set overlay -->
+    <div class="absolute inset-0 bg-black/70"></div>
+<!--  stars -->
+    <div class="star star1"></div>
+    <div class="star star2"></div>
+    <div class="star star3"></div>
+    <div class="star star4"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-12 flex flex-col lg:flex-row items-center gap-12">
+<!--  space statn -->
+        <div class="lg:w-1/2 relative flex justify-center">
+            <img src="./images/spacestation.png"alt="Space Station"class="station w-[450px]">
+        </div>
+<!-- Content -->
+        <div class="lg:w-1/2 text-white">
+          <h2 class="text-4xl md:text-5xl font-bold mb-6">About Cosmic Odyssey</h2>
+          <p class="text-gray-300 text-lg leading-8 mb-6 text-justify">Cosmic Odyssey is your gateway to the wonders of the universe. From the blazing Sun to the icy depths of Neptune, discover fascinating facts, breathtaking imagery, and the incredible science behind our Solar System.</p>
+          <p class="text-gray-300 text-lg leading-8 mb-8 text-justify">Designed for curious minds and space enthusiasts, this interactive experience lets you journey through planets, explore celestial mysteries, and witness the beauty of the cosmos—all from your browser.</p>
+           <button class="bg-blue-900 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition duration-300 hover:scale-105">Explore More</button>
+        </div>
+    </div>
+
+</section>
+<!-- planets -->
+ <section id="planets">
+  
+  <div class="py-26 bg-[url('https://images.wallpapersden.com/image/download/planet-space-stars_Z2Vubm2UmZqaraWkpJRmbmdlrWZnZWU.jpg')] bg-fixed bg-no-repeat bg-cover  text-white">
+    <h1 class="text-5xl font-bold text-center">Explore the Planets</h1>
+<div class="flex flex-wrap justify-center gap-6 mt-5 p-2">
+  <!-- <a href="#" class="bg-neutral-primary-soft block max-w-sm p-6 border border-default rounded-base shadow-xs hover:bg-neutral-secondary-medium">
+    <h5 class="mb-3 text-2xl font-semibold tracking-tight text-heading leading-8">Noteworthy technology acquisitions 2021</h5>
+    <p class="text-body">Here are the biggest technology acquisitions of 2025 so far, in reverse chronological order.</p>
+</a> -->
+<!-- From Uiverse.io by gharsh11032000 --> 
+<div class="card w-1/4 text-white">
+  <img  src="https://media.istockphoto.com/id/499771042/photo/mercury-in-colour.jpg?s=612x612&w=0&k=20&c=1BerGIwehIUaWi7YfD6e_-TM8oFbFPvUwhTZ04O3e-Q=" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+    <p class="card__title">☿ Mercury
+    </p><p class="card__description">The smallest and closest planet to the Sun, known for its rocky surface and extreme temperatures.</p>
+  </div>
+  </div>
+<div class="card w-1/4">
+  <img src="https://cdn.mos.cms.futurecdn.net/RifjtkFLBEFgzkZqWEh69P.jpg" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+    <p class="card__title">♀ Venus
+    </p><p class="card__description">A scorching world wrapped in thick clouds, making it the hottest planet in our Solar System.</p>
+  </div>
+  </div>
+<div class="card w-1/4">
+  <img src="https://cdn.mos.cms.futurecdn.net/FaWKMJQnr2PFcYCmEyfiTm-1200-80.jpg" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+    <p class="card__title">🌍 Earth
+    </p><p class="card__description">Our home planet and the only known world that supports life, rich with oceans, forests, and diverse ecosystems.</p>
+  </div>
+</div>
+<div class="card w-1/4">
+  <img src="https://media.istockphoto.com/id/647269852/photo/planet-mars.jpg?s=612x612&w=0&k=20&c=QG3rqHjFoO59LY_MNSyE2CxCPfgtUUKEdNpgebZtgRI=" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+    <p class="card__title">♂ Mars
+    </p><p class="card__description">The Red Planet, famous for its dusty landscapes, giant volcanoes, and the search for ancient life.</p>
+  </div>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-6"><!-- <a href="#" class="bg-neutral-primary-soft block max-w-sm p-6 border border-default rounded-base shadow-xs hover:bg-neutral-secondary-medium">
+    <h5 class="mb-3 text-2xl font-semibold tracking-tight text-heading leading-8">Noteworthy technology acquisitions 2021</h5>
+    <p class="text-body">Here are the biggest technology acquisitions of 2025 so far, in reverse chronological order.</p>
+</a> -->
+<!-- From Uiverse.io by gharsh11032000 --> 
+<div class="card w-1/4 ">
+  <img src="https://cdn.mos.cms.futurecdn.net/gJvsJZJtgjUXnKGyXSKDfB.gif" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+  <p class="card__title">♃ Jupiter</p>
+  <p class="card__description">
+    The largest planet in the Solar System, home to the Great Red Spot and dozens of fascinating moons.
+  </p>
+</div>
+  </div>
+<div class="card w-1/4">
+  <img src="https://images.stockcake.com/public/3/a/5/3a5dc231-c4c9-4985-9926-2a5c8f75a72b_large/stunning-saturn-view-stockcake.jpg" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+  <p class="card__title">🪐 Saturn</p>
+  <p class="card__description">
+    A magnificent gas giant celebrated for its spectacular rings made of ice and rock.
+  </p>
+</div>
+  </div>
+<div class="card w-1/4">
+  <img src="https://ychef.files.bbci.co.uk/624x351/p0257vk5.jpg" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+  <p class="card__title">♅ Uranus</p>
+  <p class="card__description">
+    An icy giant with a unique sideways rotation, giving it one of the most unusual orientations in the Solar System.
+  </p>
+</div>
+</div>
+<div class="card w-1/4">
+  <img src="https://www.shutterstock.com/shutterstock/videos/3751437749/thumb/1.jpg?ip=x480" alt="">
+  <!-- <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 5H4V19L13.2923 9.70649C13.6828 9.31595 14.3159 9.31591 14.7065 9.70641L20 15.0104V5ZM2 3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V3.9934ZM8 11C6.89543 11 6 10.1046 6 9C6 7.89543 6.89543 7 8 7C9.10457 7 10 7.89543 10 9C10 10.1046 9.10457 11 8 11Z"></path></svg> -->
+  <div class="card__content">
+  <p class="card__title">♆ Neptune</p>
+  <p class="card__description">
+    The farthest planet from the Sun, known for its deep blue color and the fastest winds in the Solar System.
+  </p>
+</div>
+</div>
+</div>
+
+  </div>
+ </section>
+<!-- moon -->
+ <!-- <section >
+  <div class="bg-[url('https://img.magnific.com/premium-photo/moon-surface-big-planet-background_665346-5019.jpg?semt=ais_hybrid&w=740&q=80')] bg-no-repeat bg-cover bg-center ">
+      <h1 class="text-5xl font-bold text-center">The Moon</h1>
+
+  <div> -->
+    <!-- From Uiverse.io by SteveBloX --> 
+<!-- <div class="card1">
+  Click me
+</div>
+  </div>
+  </div>
+ </section> -->
+ <!-- Moon Section -->
+<section id="moon" class="overflow-x-hidden">
+    <div class="relative min-h-screen bg-[url('https://img.magnific.com/premium-photo/moon-surface-big-planet-background_665346-5019.jpg?semt=ais_hybrid&w=740&q=80')] bg-cover bg-fixed bg-no-repeat">
+<!-- sett dark overlay -->
+        <div class="absolute inset-0 bg-black/60"></div>
+        <!-- content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-20">
+        <!-- h1 -->
+            <h1 class="text-5xl md:text-6xl font-bold text-center text-white">The Moon</h1>
+            <p class="text-center text-gray-300 mt-4 max-w-3xl mx-auto">Earth's only natural satellite, the Moon has fascinated humanity for centuries. From influencing ocean tides to inspiring space exploration, it remains one of the most iconic celestial bodies in our Solar System.</p>
+            <!-- descrip -->
+            <div class="grid lg:grid-cols-2 gap-12 items-center mt-16">
+                <!-- left moon img -->
+                <div class="flex justify-center">
+                    <img id="moonImg" src="./images/moon.png"alt="Moon"class="w-72 md:w-96"></div>
+                <!-- right cont -->
+                <div>
+                    <h2 class="text-3xl font-semibold text-white">Earth's Timeless Companion</h2>
+                    <p class="text-gray-300 mt-5 leading-8">The Moon is the fifth largest natural satellite in the Solar System. Its cratered surface tells the story of billions of years of cosmic history, while its gravitational pull creates Earth's ocean tides. </p>
+                    <!-- smallboxess bygrid -->
+                    <div class="grid grid-cols-2 gap-5 mt-8">
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-700 text-2xl font-bold">3,474 km</h3>
+                            <p class="text-gray-300 mt-2">Diameter</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-700 text-2xl font-bold">384,400 km</h3>
+                            <p class="text-gray-300 mt-2">Distance from Earth</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-700 text-2xl font-bold">27.3 Days</h3>
+                            <p class="text-gray-300 mt-2">Orbital Period</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-700 text-2xl font-bold">1969</h3>
+                            <p class="text-gray-300 mt-2">First Human Landing</p>
+                        </div>
+
+                    </div>
+
+                    <button class="mt-8 px-7 py-3 bg-blue-900 hover:bg-blue-600 rounded-full text-white font-semibold transition"> Discover More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- galaxy -->
+<section id="galaxy">
+    <div class="relative min-h-screen bg-[url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1920&auto=format&fit=crop')] bg-cover bg-fixed">
+        <!-- setting overlay in dark -->
+        <div class="absolute inset-0 bg-black/70"></div>
+        <!-- Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 h-full flex items-center">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- left content -->
+                <div>
+                    <p class="uppercase tracking-[5px] text-blue-400 font-semibold">Beyond Our Solar System</p>
+                    <h1 class="text-5xl md:text-6xl font-bold text-white mt-4">The Milky Way Galaxy</h1>
+                    <h2 class="text-2xl text-blue-300 mt-4">Our Home Among Billions of Stars</h2>
+                    <p class="text-gray-300 leading-8 mt-6">The Milky Way is a magnificent spiral galaxy that is home to our Solar System and billions of other stars. Stretching across nearly 100,000 light-years, it contains countless planets, nebulae, star clusters, and cosmic mysteries</p>
+                    <!-- small boxes -->
+                    <div class="grid grid-cols-2 gap-5 mt-10">
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-400 text-2xl font-bold">100–400B</h3>
+                            <p class="text-gray-300 mt-2">Stars</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-400 text-2xl font-bold">Spiral </h3>
+                            <p class="text-gray-300 mt-2">Galaxy Type</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-400 text-2xl font-bold">100,000 LY</h3>
+                            <p class="text-gray-300 mt-2">Diameter</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl p-5">
+                            <h3 class="text-blue-400 text-2xl font-bold">
+                                Solar System</h3>
+                            <p class="text-gray-300 mt-2">Our Home</p>
+                        </div>
+
+                    </div>
+                    <button class="mt-8 px-8 py-3 rounded-full bg-blue-900 hover:bg-blue-600 text-white font-semibold transition">Explore the Universe</button>
+                </div>
+
+                <!-- right img -->
+                <div class="flex justify-center">
+                    <img src="https://www.freeiconspng.com/uploads/galaxy-string-600x405-12.png"alt="Galaxy"class="w-full max-w-md rounded-full shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- rocket for all slides -->
+
+<img id="rocket" 
+src="https://www.freeiconspng.com/uploads/red-rocket-png-5.png"
+alt="rocket">
+
+
+<!-- footer -->
+ 
+
+<footer id="contact" class="bg-gray-300">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Cosmic Odyssey</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Planets</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Moon</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Galaxy</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Help center</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Discord Server</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Twitter</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Facebook</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Download</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">iOS</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Android</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Windows</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">MacOS</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+        <span class="text-sm text-body sm:text-center">© 2026 <a href="https://flowbite.com/">Cosmic Odyssey™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+          <a href="#" class="text-body hover:text-heading">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Facebook page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18.942 5.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.586 11.586 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3 17.392 17.392 0 0 0-2.868 11.662 15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.638 10.638 0 0 1-1.706-.83c.143-.106.283-.217.418-.331a11.664 11.664 0 0 0 10.118 0c.137.114.277.225.418.331-.544.328-1.116.606-1.71.832a12.58 12.58 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM8.678 14.813a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.929 1.929 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z"/></svg>
+                <span class="sr-only">Discord community</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">GitHub account</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 10 10A10.009 10.009 0 0 0 12 2Zm6.613 4.614a8.523 8.523 0 0 1 1.93 5.32 20.093 20.093 0 0 0-5.949-.274c-.059-.149-.122-.292-.184-.441a23.879 23.879 0 0 0-.566-1.239 11.41 11.41 0 0 0 4.769-3.366ZM10 3.707a8.82 8.82 0 0 1 2-.238 8.5 8.5 0 0 1 5.664 2.152 9.608 9.608 0 0 1-4.476 3.087A45.755 45.755 0 0 0 10 3.707Zm-6.358 6.555a8.57 8.57 0 0 1 4.73-5.981 53.99 53.99 0 0 1 3.168 4.941 32.078 32.078 0 0 1-7.9 1.04h.002Zm2.01 7.46a8.51 8.51 0 0 1-2.2-5.707v-.262a31.641 31.641 0 0 0 8.777-1.219c.243.477.477.964.692 1.449-.114.032-.227.067-.336.1a13.569 13.569 0 0 0-6.942 5.636l.009.003ZM12 20.556a8.508 8.508 0 0 1-5.243-1.8 11.717 11.717 0 0 1 6.7-5.332.509.509 0 0 1 .055-.02 35.65 35.65 0 0 1 1.819 6.476 8.476 8.476 0 0 1-3.331.676Zm4.772-1.462A37.232 37.232 0 0 0 15.113 13a12.513 12.513 0 0 1 5.321.364 8.56 8.56 0 0 1-3.66 5.73h-.002Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Dribbble account</span>
+            </a>
+        </div>
+      </div>
+    </div>
+</footer>
+
+
+
+<!-- trial parallax
+<section class="relative h-screen w-full overflow-hidden bg-cover bg-center bg-fixed"
+  style="background-image:url('https://images.unsplash.com/photo-1472712739516-7ad2b786e1f7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHNwYWNlJTIwc2t5fGVufDB8fDB8fHww');">
+
+  <div class=" relative z-10 mx-auto flex h-full max-w-7xl items-center px-6">
+    <div class="parallax max-w-2xl text-white ">
+      <h1 id="text" class="text-5xl font-bold">Explore the Universe <br> One Scroll at a Time.</h1>
+      <p id="text" class="mt-6 text-justify">
+        Embark on an unforgettable journey through the cosmos...
+      </p>
+      <button id="text" class="mt-6 rounded bg-blue-800 px-4 py-2.5 text-sm font-medium text-white">
+        Start Journey
+      </button>
+          <img src="./images/astroo.avif" alt="">
+    <img src="./images/cloud 1.avif" alt="">
+    <img src="./images/cloud 1.avif" alt="">
+    <img src="./images/cloud 1.avif" alt="">
+    <img src="./images/cloud 1.avif" alt="">
+    </div>
+
+  </div>
+  </section> -->
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+<!-- jslink -->
+ <script src="./script.js"></script>
+
+
+</body>
+</html>

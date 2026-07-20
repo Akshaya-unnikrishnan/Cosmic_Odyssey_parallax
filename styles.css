@@ -1,0 +1,362 @@
+/* From Uiverse.io by gharsh11032000 */ 
+.card {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  /* background: linear-gradient(-45deg, #f89b29 0%, #ff0f7b 100% ); */
+  /* background-image: url('https://images.wallpapersden.com/image/download/planet-space-stars_Z2Vubm2UmZqaraWkpJRmbmdlrWZnZWU.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; */
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.card svg {
+  width: 48px;
+  fill: #333;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.card:hover {
+  transform: rotate(-5deg) scale(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+    background-image: url('https://images.wallpapersden.com/image/download/planet-space-stars_Z2Vubm2UmZqaraWkpJRmbmdlrWZnZWU.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: 0;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.card:hover .card__content {
+  transform: translate(-50%, -50%) rotate(0deg);
+  opacity: 1;
+}
+
+.card__title {
+  margin: 0;
+  font-size: 24px;
+  /* color: #333; */
+  font-weight: 700;
+}
+
+.card__description {
+  margin: 10px 0 0;
+  font-size: 14px;
+  /* color: #777; */
+  line-height: 1.4;
+}
+
+.card:hover svg {
+  scale: 0;
+  transform: rotate(-45deg);
+}
+body{
+    overflow-x:hidden;
+}
+
+
+/* moon */
+/* From Uiverse.io by SteveBloX */ 
+.card1 {
+  box-sizing: border-box;
+  width: 400px;
+  height: 354px;
+  /* width: 190px;
+  height: 254px; */
+  background: rgba(217, 217, 217, 0.58);
+  border: 1px solid white;
+  box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(6px);
+  border-radius: 17px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.5s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  font-weight: bolder;
+  color: black;
+}
+
+.card1:hover {
+  border: 1px solid black;
+  transform: scale(1.05);
+}
+
+.card1:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+
+/* #astronaut{
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+} */
+
+/* astro */
+.astro{
+    animation: float 4s ease-in-out infinite;
+}
+
+
+@keyframes float {
+
+    0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-18px);
+}
+}
+
+
+
+
+/* .paralllax{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#text{
+  position: absolute;
+}
+.parallax img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  width: 100%;
+} */
+
+.parallax {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* All images */
+.parallax img{
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Content */
+.content{
+    position: absolute;
+    top:50%;
+    left:8%;
+    transform:translateY(-50%);
+    z-index:20;
+    max-width:550px;
+    color:#fff;
+}
+
+.title{
+    font-size:3.5rem;
+    font-weight:700;
+    line-height:1.1;
+}
+
+.content p{
+    margin:25px 0;
+    line-height:1.7;
+}
+
+.content button{
+    padding:12px 28px;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Astronaut */
+.astro{
+    width:260px;
+    right:15%;
+    top:28%;
+    z-index:12;
+}
+
+/* Clouds */
+
+.cloud{
+    position:absolute;
+    pointer-events:none;
+}
+
+/* Top Left */
+.cloud1{
+    width:420px;
+    top:8%;
+    left:-120px;
+    z-index:4;
+}
+
+/* Top Right */
+.cloud2{
+    width:380px;
+    top:18%;
+    right:-100px;
+    z-index:8;
+}
+
+/* Bottom Left */
+.cloud3{
+    width:560px;
+    bottom:-40px;
+    left:10%;
+    z-index:18;
+}
+
+/* Bottom Right */
+.cloud4{
+    width:500px;
+    bottom:-20px;
+    right:8%;
+    z-index:18;
+}
+
+/* Middle Left */
+.cloud5{
+    width:300px;
+    top:40%;
+    left:-80px;
+    z-index:10;
+}
+
+/* Middle Right */
+.cloud6{
+    width:340px;
+    top:48%;
+    right:-60px;
+    z-index:10;
+}
+
+/* Small Cloud */
+.cloud7{
+    width:220px;
+    top:12%;
+    left:40%;
+    z-index:6;
+}
+
+/* Behind Astronaut */
+.cloud8{
+    width:320px;
+    top:32%;
+    right:18%;
+    z-index:11;
+}
+
+
+
+
+
+.station{
+    width:450px;
+    pointer-events:none;
+    filter:drop-shadow(0 0 25px rgba(255,255,255,.25));
+    will-change:transform;
+}
+
+/* Stars */
+
+.star{
+    position:absolute;
+    width:4px;
+    height:4px;
+    border-radius:50%;
+    background:white;
+    animation:twinkle 2s infinite alternate;
+}
+
+.star1{
+    top:15%;
+    left:12%;
+}
+
+.star2{
+    top:25%;
+    right:18%;
+}
+
+.star3{
+    bottom:20%;
+    left:30%;
+}
+
+.star4{
+    bottom:30%;
+    right:10%;
+}
+
+@keyframes twinkle{
+
+    from{
+        opacity:.3;
+        transform:scale(.8);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.6);
+    }
+
+}
+
+
+/* meteors */
+/* rocket */
+#rocket{
+
+    position:fixed;
+
+    right:40px;
+
+    bottom:100px;
+
+    width:90px;
+
+    z-index:999;
+
+    transform:rotate(-45deg);
+
+    transition:transform 0.2s ease;
+
+    pointer-events:none;
+}
